@@ -29,7 +29,6 @@ Este repositório reúne atividades da disciplina de **Engenharia de Requisitos*
 | Artefato solicitado | Arquivo ou link | Situação / observação |
 |---|---|---|
 | Documento de Visão | [Canvas de Visão de Produto](Unidade-5/Canvas-de-Vis%C3%A3o-de-Produto.md) | **Revisar:** o canvas disponível tem o tema “Desperdício de alimentos em mercados”, diferente do projeto da Clínica Vida+ Saúde. Alinhar o documento ao escopo do projeto final. |
-| Documento do projeto final | [Clínica Vida+ Saúde (PDF)](Unidade-3/Clinica_Vida_Saude.pdf) | Documento principal do projeto. Consulte o PDF para localizar e validar os artefatos nele reunidos. |
 | Personas | [Clínica Vida+ Saúde (PDF)](Unidade-3/Clinica_Vida_Saude.pdf) | Verificar no documento se as personas estão descritas com perfil, necessidades, características e expectativas. Se estiverem, registrar as páginas ou criar um arquivo Markdown específico e linká-lo aqui. |
 | Jornada do Usuário | [Clínica Vida+ Saúde (PDF)](Unidade-3/Clinica_Vida_Saude.pdf) | Verificar se há representação das etapas de interação do usuário com a solução; se não houver, criar e adicionar o artefato. |
 | Backlog e priorização | [Atividade MoSCoW](Unidade-3/MoSCoW.md) e [Técnica MoSCoW](Unidade-4/Técnica-MoSCoW.md) | Há requisitos funcionais e não funcionais priorizados. **Faltam estimativas de esforço** para caracterizar o backlog como estimado. |
