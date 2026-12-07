@@ -1,9 +1,23 @@
 # Organização das atividades por unidade
 
+### Unidade 1 — Visão Geral da Engenharia de Requisitos
+Estudo dos requisitos no ciclo de vida do software, dos processos de requisitos e dos papéis envolvidos.
 - [Unidade 1](Unidade-1/)
+
+### Unidade 2 — Análise de Negócio: IIBA e BABOK
+Síntese das principais áreas de conhecimento e conceitos fundamentais da análise de negócios.
 - [Unidade 2](Unidade-2/)
+
+### Unidade 3 — Gerenciamento de Processos de Negócio: BPM e CBOK
+Espaço destinado à atividade sobre BPM e CBOK.
 - [Unidade 3](Unidade-3/)
+
+### Unidade 4 — Análise de Requisitos
+Guia prático sobre classificação e priorização de requisitos utilizando a técnica MoSCoW
 - [Unidade 4](Unidade-4/)
+
+### Unidade 5 — Processo de Produção de Requisitos
+Estruturação do pitch do produto, levantamento inicial de requisitos e modelagem UML.
 - [Unidade 5](Unidade-5/)
 
 # Projeto final — Engenharia de Requisitos
