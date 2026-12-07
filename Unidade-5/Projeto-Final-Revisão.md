@@ -2,15 +2,15 @@
 
 Documento de Visão – Sistema de Desperdício de Alimentos em Mercados
 
-1. Descrição do Problema
+## 1. Descrição do Problema
 
 Muitos supermercados, padarias e restaurantes descartam alimentos que ainda estão próprios para consumo por estarem próximos do vencimento. Isso gera prejuízos financeiros e aumenta o desperdício, enquanto muitas pessoas precisam de alimentos com preços mais acessíveis.
 
-2. Objetivos
+### 1.1. Objetivos
 
 Desenvolver um aplicativo que ajude a reduzir o desperdício de alimentos, conectando estabelecimentos a consumidores e instituições sociais.
 
-3. Escopo
+### 1.2. Escopo
 
 O sistema permitirá:
 
@@ -21,15 +21,15 @@ O sistema permitirá:
 - Retirada dos produtos por QR Code.
 - Doação de alimentos não vendidos.
 
-4. Proposta de Solução
+### 1.3 Proposta de Solução
 
 Criar uma plataforma onde os estabelecimentos possam anunciar alimentos próximos do vencimento com desconto de 50%. Os consumidores poderão comprar esses produtos por preços menores, enquanto os alimentos não vendidos poderão ser destinados a ONGs cadastradas.
 
-5. Resultados Esperados
+### 1.4 Resultados Esperados
 
 Reduzir o desperdício de alimentos, diminuir os prejuízos dos comerciantes, oferecer economia aos consumidores e ajudar instituições sociais.
 
-## 1. Personas
+## 2. Personas
 
 As personas representam os principais perfis de usuários que utilizarão o Sistema de Desperdício de Alimentos em Mercados. Elas foram elaboradas de forma fictícia, com base no público-alvo e nas necessidades identificadas durante a definição do projeto.
 
@@ -102,11 +102,11 @@ As personas representam os principais perfis de usuários que utilizarão o Sist
 
 ---
 
-## 2. Jornada do Usuário
+## 3. Jornada do Usuário
 
 A jornada do usuário representa as principais etapas de interação com o sistema, desde o primeiro acesso até a conclusão de uma ação.
 
-### 2.1 Jornada do Consumidor
+### 3.1 Jornada do Consumidor
 
 | Etapa | Ação do usuário | Resposta do sistema |
 |---|---|---|
@@ -121,7 +121,7 @@ A jornada do usuário representa as principais etapas de interação com o siste
 
 **Resultado esperado:** O consumidor consegue adquirir alimentos com 50% de desconto, de maneira simples e organizada.
 
-### 2.2 Jornada do Estabelecimento
+### 3.2 Jornada do Estabelecimento
 
 | Etapa | Ação do usuário | Resposta do sistema |
 |---|---|---|
@@ -135,7 +135,7 @@ A jornada do usuário representa as principais etapas de interação com o siste
 
 **Resultado esperado:** O estabelecimento reduz o desperdício, recupera parte do valor dos produtos e organiza as doações.
 
-### 2.3 Jornada da ONG ou Instituição Social
+### 3.3 Jornada da ONG ou Instituição Social
 
 | Etapa | Ação do usuário | Resposta do sistema |
 |---|---|---|
@@ -150,7 +150,7 @@ A jornada do usuário representa as principais etapas de interação com o siste
 
 ---
 
-## 3. Backlog Estimado
+## 4. Backlog Estimado
 
 O backlog reúne as principais funcionalidades do sistema, organizadas por prioridade e estimativa de esforço.
 
@@ -192,11 +192,11 @@ As estimativas utilizam **Story Points**, seguindo uma escala simplificada de Fi
 
 ---
 
-## 4. Rastreabilidade
+## 5. Rastreabilidade
 
 A rastreabilidade permite relacionar os requisitos funcionais, histórias de usuário, critérios de aceitação e entregas planejadas. Dessa maneira, é possível acompanhar se cada necessidade identificada está contemplada no planejamento do sistema.
 
-### 4.1 Matriz de Rastreabilidade
+### 5.1 Matriz de Rastreabilidade
 
 | Requisito | História de usuário | Critério de aceitação | Entrega planejada |
 |---|---|---|---|
@@ -213,7 +213,7 @@ A rastreabilidade permite relacionar os requisitos funcionais, histórias de usu
 | RF17 e RF18 | US17 e US18 — Como consumidor e estabelecimento, quero utilizar um código QR para confirmar a retirada. | O código deve identificar a reserva e permitir a confirmação da retirada. | Geração e leitura de QR Code. |
 | RF19 e RF20 | US19 e US20 — Como consumidor, quero cancelar reservas e receber notificações sobre minhas compras. | O sistema deve respeitar as regras de cancelamento e enviar notificações previstas. | Módulo de cancelamento e notificações. |
 
-### 4.2 Rastreabilidade dos Requisitos Não Funcionais
+### 5.2 Rastreabilidade dos Requisitos Não Funcionais
 
 | Requisito | Necessidade atendida | Critério de verificação |
 |---|---|---|
@@ -230,7 +230,7 @@ A rastreabilidade permite relacionar os requisitos funcionais, histórias de usu
 | RNF20 | Auditoria e rastreabilidade. | Manter registros auditáveis das vendas e doações pelo período legal exigido. |
 | RNF22 | Integrações externas. | Verificar integração com serviços de pagamento, mapas e notificações push. |
 
-### 4.3 Critérios gerais de conclusão
+### 5.3 Critérios gerais de conclusão
 
 Uma funcionalidade será considerada concluída quando:
 
@@ -240,7 +240,7 @@ Uma funcionalidade será considerada concluída quando:
 4. Ter sua documentação atualizada.
 5. Estar vinculada ao requisito correspondente no controle de tarefas do projeto.
 
-### 4.4 Relação com as entregas do projeto
+### 5.4 Relação com as entregas do projeto
 
 As entregas devem ser identificadas pelos mesmos códigos utilizados nos requisitos e nas histórias de usuário. Essa prática facilita a identificação da funcionalidade implementada e permite verificar quais requisitos ainda precisam ser atendidos.
 
