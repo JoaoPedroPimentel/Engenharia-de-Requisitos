@@ -32,7 +32,7 @@ Este repositório reúne atividades da disciplina de **Engenharia de Requisitos*
 | Personas | [Clínica Vida+ Saúde (PDF)](Unidade-3/Clinica_Vida_Saude.pdf) | Verificar no documento se as personas estão descritas com perfil, necessidades, características e expectativas. Se estiverem, registrar as páginas ou criar um arquivo Markdown específico e linká-lo aqui. |
 | Jornada do Usuário | [Clínica Vida+ Saúde (PDF)](Unidade-3/Clinica_Vida_Saude.pdf) | Verificar se há representação das etapas de interação do usuário com a solução; se não houver, criar e adicionar o artefato. |
 | Backlog e priorização | [Atividade MoSCoW](Unidade-3/MoSCoW.md) e [Técnica MoSCoW](Unidade-4/Técnica-MoSCoW.md) | Há requisitos funcionais e não funcionais priorizados. **Faltam estimativas de esforço** para caracterizar o backlog como estimado. |
-| Avaliação da Comunidade | — | Não há formulário preenchido identificado na estrutura atual. Adicionar o formulário respondido e atualizar este link. |
+| Avaliação da Comunidade | [Avaliação da Comunidade](https://github.com/JoaoPedroPimentel/Engenharia-de-Requisitos/blob/main/Unidade-5/ER_B_ACE%20-%202026.2%20-%20%20AVALIA%C3%87%C3%83O%20COMUNIDADE%20PARTICIPANTE.pdf) | Não há formulário preenchido identificado na estrutura atual. Adicionar o formulário respondido e atualizar este link. |
 | Rastreabilidade | [Atividade MoSCoW](Unidade-3/MoSCoW.md) e [Clínica Vida+ Saúde (PDF)](Unidade-3/Clinica_Vida_Saude.pdf) | Há requisitos identificados e priorizados. Ainda é necessário verificar/completar a relação entre requisitos, histórias de usuário, critérios de aceitação e entregas. |
 
 ## Outros materiais relacionados
