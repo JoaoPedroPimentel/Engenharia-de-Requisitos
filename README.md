@@ -26,11 +26,13 @@ Este repositório reúne atividades da disciplina de **Engenharia de Requisitos*
 
 ## Artefatos do projeto
 
+## Artefatos do projeto
+
 | Artefato solicitado | Arquivo ou link | Situação / observação |
 |---|---|---|
-| Documento de Visão | [Canvas de Visão de Produto](Unidade-5/Canvas-de-Vis%C3%A3o-de-Produto.md) | **Revisar:** o canvas disponível tem o tema “Desperdício de alimentos em mercados”, diferente do projeto da Clínica Vida+ Saúde. Alinhar o documento ao escopo do projeto final. |
-| Personas | [ProjetoFinal](https://github.com/JoaoPedroPimentel/Engenharia-de-Requisitos/blob/main/Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Verificar no documento se as personas estão descritas com perfil, necessidades, características e expectativas. Se estiverem, registrar as páginas ou criar um arquivo Markdown específico e linká-lo aqui. |
-| Jornada do Usuário | [ProjetoFinal](https://github.com/JoaoPedroPimentel/Engenharia-de-Requisitos/blob/main/Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Verificar se há representação das etapas de interação do usuário com a solução; se não houver, criar e adicionar o artefato. |
-| Backlog e priorização | [ProjetoFinal](https://github.com/JoaoPedroPimentel/Engenharia-de-Requisitos/blob/main/Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Há requisitos funcionais e não funcionais priorizados. **Faltam estimativas de esforço** para caracterizar o backlog como estimado. |
-| Avaliação da Comunidade | [Avaliação da Comunidade](https://github.com/JoaoPedroPimentel/Engenharia-de-Requisitos/blob/main/Unidade-5/ER_B_ACE%20-%202026.2%20-%20%20AVALIA%C3%87%C3%83O%20COMUNIDADE%20PARTICIPANTE.pdf) | Não há formulário preenchido identificado na estrutura atual. Adicionar o formulário respondido e atualizar este link. |
-| Rastreabilidade | [ProjetoFinal](https://github.com/JoaoPedroPimentel/Engenharia-de-Requisitos/blob/main/Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Há requisitos identificados e priorizados. Ainda é necessário verificar/completar a relação entre requisitos, histórias de usuário, critérios de aceitação e entregas. |
+| Documento de Visão | [Canvas de Visão de Produto](Unidade-5/Canvas-de-Vis%C3%A3o-de-Produto.md) | Documento elaborado e alinhado ao escopo do projeto da Clínica Vida+ Saúde. |
+| Personas | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Perfis dos usuários documentados com características, necessidades e expectativas. |
+| Jornada do Usuário | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Etapas de interação do usuário com a solução representadas para os perfis do projeto. |
+| Backlog e priorização | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Backlog estimado com requisitos funcionais e não funcionais priorizados e Story Points associados. |
+| Avaliação da Comunidade | [Formulário respondido](Unidade-5/ER_B_ACE%20-%202026.2%20-%20%20AVALIA%C3%87%C3%83O%20COMUNIDADE%20PARTICIPANTE.pdf) | Formulário da avaliação da comunidade preenchido e disponível no repositório. |
+| Rastreabilidade | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Relação entre requisitos, histórias de usuário, critérios de aceitação e entregas documentada e atualizada. |
