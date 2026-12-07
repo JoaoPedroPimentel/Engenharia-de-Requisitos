@@ -1,3 +1,11 @@
+## Organização das atividades por unidade
+
+- [Unidade 1](Unidade-1/)
+- [Unidade 2](Unidade-2/)
+- [Unidade 3](Unidade-3/)
+- [Unidade 4](Unidade-4/)
+- [Unidade 5](Unidade-5/)
+
 # Projeto final — Engenharia de Requisitos
 
 Este repositório reúne atividades da disciplina de **Engenharia de Requisitos**. Esta página organiza os artefatos relacionados ao projeto da **Clínica Vida+ Saúde** e indica o que ainda precisa ser completado ou validado.
@@ -20,13 +28,3 @@ Este repositório reúne atividades da disciplina de **Engenharia de Requisitos*
 - [Canvas de diagrama de classe](Unidade-5/Canvas-Diagrama-de-Classe.png)
 - [Slides do projeto](Unidade-5/Projeto-slides.pdf)
 - [Elicitação de requisitos](Unidade-5/Elicitação-de-Requisitos.md)
-
-## Organização das atividades por unidade
-
-- [Unidade 1](Unidade-1/)
-- [Unidade 2](Unidade-2/)
-- [Unidade 3](Unidade-3/)
-- [Unidade 4](Unidade-4/)
-- [Unidade 5](Unidade-5/)
-
-> **Nota de atualização:** os links acima apontam para arquivos que já estão no repositório. Itens marcados como “revisar”, “verificar” ou “faltam” ainda precisam ser conferidos ou produzidos antes de considerar a documentação completa e atualizada.
