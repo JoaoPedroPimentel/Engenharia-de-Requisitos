@@ -1,5 +1,34 @@
 # Documentação de Requisitos
 
+Documento de Visão – Sistema de Desperdício de Alimentos em Mercados
+
+1. Descrição do Problema
+
+Muitos supermercados, padarias e restaurantes descartam alimentos que ainda estão próprios para consumo por estarem próximos do vencimento. Isso gera prejuízos financeiros e aumenta o desperdício, enquanto muitas pessoas precisam de alimentos com preços mais acessíveis.
+
+2. Objetivos
+
+Desenvolver um aplicativo que ajude a reduzir o desperdício de alimentos, conectando estabelecimentos a consumidores e instituições sociais.
+
+3. Escopo
+
+O sistema permitirá:
+
+- Cadastro de consumidores, estabelecimentos e ONGs.
+- Divulgação de alimentos com 50% de desconto.
+- Busca e reserva de ofertas.
+- Pagamento pelo aplicativo.
+- Retirada dos produtos por QR Code.
+- Doação de alimentos não vendidos.
+
+4. Proposta de Solução
+
+Criar uma plataforma onde os estabelecimentos possam anunciar alimentos próximos do vencimento com desconto de 50%. Os consumidores poderão comprar esses produtos por preços menores, enquanto os alimentos não vendidos poderão ser destinados a ONGs cadastradas.
+
+5. Resultados Esperados
+
+Reduzir o desperdício de alimentos, diminuir os prejuízos dos comerciantes, oferecer economia aos consumidores e ajudar instituições sociais.
+
 ## 1. Personas
 
 As personas representam os principais perfis de usuários que utilizarão o Sistema de Desperdício de Alimentos em Mercados. Elas foram elaboradas de forma fictícia, com base no público-alvo e nas necessidades identificadas durante a definição do projeto.
