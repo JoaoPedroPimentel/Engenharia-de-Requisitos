@@ -30,7 +30,7 @@ Este repositório reúne atividades da disciplina de **Engenharia de Requisitos*
 
 | Artefato solicitado | Arquivo ou link | Situação / observação |
 |---|---|---|
-| Documento de Visão | [Canvas de Visão de Produto](Unidade-5/Canvas-de-Vis%C3%A3o-de-Produto.md) | Documento elaborado e alinhado ao escopo do projeto da Clínica Vida+ Saúde. |
+| Documento de Visão | [Canvas de Visão de Produto](Unidade-5/Canvas-de-Vis%C3%A3o-de-Produto.md) | Documento elaborado e alinhado ao escopo do projeto final. |
 | Personas | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Perfis dos usuários documentados com características, necessidades e expectativas. |
 | Jornada do Usuário | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Etapas de interação do usuário com a solução representadas para os perfis do projeto. |
 | Backlog e priorização | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Backlog estimado com requisitos funcionais e não funcionais priorizados e Story Points associados. |
