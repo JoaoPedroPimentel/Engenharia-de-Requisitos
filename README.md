@@ -26,9 +26,9 @@ Este repositório reúne atividades da disciplina de **Engenharia de Requisitos*
 
 ## Artefatos do projeto
 
-| Artefato solicitado | Arquivo ou link | Situação / observação |
+| Artefato solicitado | Arquivo ou link | Obervação |
 |---|---|---|
-| Documento de Visão | [Projeto-Final-Revisado](https://github.com/JoaoPedroPimentel/Engenharia-de-Requisitos/blob/main/Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Documento elaborado e alinhado ao escopo do projeto final. |
+| Documento de Visão | [Projeto-Final-Revisado](https://github.com/JoaoPedroPimentel/Engenharia-de-Requisitos/blob/main/Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Soluções do Projeto apresentado|
 | Personas | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Perfis dos usuários documentados com características, necessidades e expectativas. |
 | Jornada do Usuário | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Etapas de interação do usuário com a solução representadas para os perfis do projeto. |
 | Backlog e priorização | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Backlog estimado com requisitos funcionais e não funcionais priorizados e Story Points associados. |
