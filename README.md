@@ -26,8 +26,6 @@ Este repositório reúne atividades da disciplina de **Engenharia de Requisitos*
 
 ## Artefatos do projeto
 
-## Artefatos do projeto
-
 | Artefato solicitado | Arquivo ou link | Situação / observação |
 |---|---|---|
 | Documento de Visão | [Canvas de Visão de Produto](Unidade-5/Canvas-de-Vis%C3%A3o-de-Produto.md) | Documento elaborado e alinhado ao escopo do projeto final. |
