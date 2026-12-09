@@ -34,3 +34,8 @@ Este repositório reúne atividades da disciplina de **Engenharia de Requisitos*
 | Backlog e priorização | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Backlog estimado com requisitos funcionais e não funcionais priorizados e Story Points associados. |
 | Avaliação da Comunidade | [Formulário respondido](Unidade-5/ER_B_ACE%20-%202026.2%20-%20%20AVALIA%C3%87%C3%83O%20COMUNIDADE%20PARTICIPANTE.pdf) | Formulário da avaliação da comunidade preenchido e disponível no repositório. |
 | Rastreabilidade | [Projeto-Final-Revisado](Unidade-5/Projeto-Final-Revis%C3%A3o.md) | Relação entre requisitos, histórias de usuário, critérios de aceitação e entregas documentada e atualizada. |
+
+---
+## Aplicativo do Projeto(FoodSave)
+
+[FoodSave](https://joaopedropimentel.github.io/App-do-Mercado/)
