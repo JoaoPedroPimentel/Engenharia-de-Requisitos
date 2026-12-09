@@ -254,3 +254,10 @@ As entregas devem ser identificadas pelos mesmos códigos utilizados nos requisi
 | E06 | Retirada e confirmação por QR Code | RF17 e RF18 |
 | E07 | Notificações e acompanhamento | RF20, RF21 e RF22 |
 | E08 | Segurança, auditoria e qualidade | Requisitos não funcionais aplicáveis |
+
+
+### Alunos responáveis
+João Pedro Pimentel de Freitas 
+Nicolle da Silva Coelho
+Victor Gabriel Madeiro Brito Marques
+
