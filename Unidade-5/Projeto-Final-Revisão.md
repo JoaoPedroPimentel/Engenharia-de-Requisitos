@@ -258,8 +258,10 @@ As entregas devem ser identificadas pelos mesmos códigos utilizados nos requisi
 ---
 
 ## Alunos responáveis
----
-João Pedro Pimentel de Freitas,
-Nicolle da Silva Coelho,
+
+João Pedro Pimentel de Freitas
+
+Nicolle da Silva Coelho
+
 Victor Gabriel Madeiro Brito Marques
 
