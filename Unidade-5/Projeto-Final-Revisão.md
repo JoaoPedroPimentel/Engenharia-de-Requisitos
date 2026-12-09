@@ -1,4 +1,4 @@
-# Documentação de Requisitos
+# Documentação do Projeto
 
 Documento de Visão – Sistema de Desperdício de Alimentos em Mercados
 
