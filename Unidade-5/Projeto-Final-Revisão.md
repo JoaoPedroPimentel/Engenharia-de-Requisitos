@@ -1,8 +1,8 @@
 # Documentação do Projeto
 
-Documento de Visão – Sistema de Desperdício de Alimentos em Mercados
+## Sistema de Desperdício de Alimentos em Mercados
 
-## 1. Descrição do Problema
+## 1. Documento de Visão
 
 Muitos supermercados, padarias e restaurantes descartam alimentos que ainda estão próprios para consumo por estarem próximos do vencimento. Isso gera prejuízos financeiros e aumenta o desperdício, enquanto muitas pessoas precisam de alimentos com preços mais acessíveis.
 
